@@ -15,6 +15,8 @@ public final class CuriosCompat {
     public static final String MOD_ID = "curios";
     public static final String CURRENCY = "currency";
     public static final String BELT = "belt";
+    /** RatCore: Curios Extras slot; pouches and satchels may be worn there instead of the currency slot. */
+    public static final String SATCHEL = "satchel";
     public static final String HANDS = "hands";
 
     private CuriosCompat() {
@@ -29,6 +31,10 @@ public final class CuriosCompat {
             return coins;
         }
         ItemStack remaining = insertIntoSlot(player, CURRENCY, coins);
+        if (remaining.isEmpty()) {
+            return remaining;
+        }
+        remaining = insertIntoSlot(player, SATCHEL, remaining);
         if (remaining.isEmpty()) {
             return remaining;
         }

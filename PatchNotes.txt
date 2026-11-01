@@ -1,6 +1,11 @@
 Rat Currency Patch Notes
 ========================
 
+1.1.3
+-----
+- Coin pouches and the Rat Coin satchel worn in the RatCore: Curios Extras "satchel" slot now
+  collect coins like the currency slot does (checked after currency, before belt and hands).
+
 1.1.2
 -----
 - RealmRPG: Fallen Adventurers compat: breaking an adventurer skeleton drops 1 copper to
