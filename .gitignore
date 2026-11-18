@@ -54,6 +54,7 @@ eula.txt
 forge*changelog.txt
 /changelog.txt
 /README.txt
+/scripts 
 
 # Logs / crash dumps
 *.log
