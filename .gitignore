@@ -91,3 +91,6 @@ Non-Project/
 CustomGUI/
 old src
 da og files/
+
+# Local-only docs: roadmap, architecture, research, testing (never pushed)
+/docs/
